@@ -90,7 +90,14 @@ ProtocolZero/
 
 Protocol Zero is designed with **location as a first-class citizen**. It uses standard RESTful APIs for CRUD operations and heavy data loading, and **Socket.io** for real-time state propagation of active incidents. The database relies heavily on MongoDB's `$near` and `$geoWithin` capabilities for radius-based alerts and assignments.
 
-For deep technical details, schema models, and logic flowcharts, please refer to the [System Architecture Document](./system_architecture.md).
+## Project Documentation
+
+We recommend the following reading order for new contributors.
+
+1. [System architecture](./system_architecture.md) explains how reports reach nearby volunteers and response teams.
+2. [API reference](./API_DOCUMENTATION.md) shows how to authenticate with Firebase and call protected endpoints.
+3. [Implementation roadmap](./PROTOCOL_ZERO_ROADMAP.md) outlines the six phases of the prototype.
+4. [Design plan](./design_plan.md) breaks down the remaining work, including resource allocation and email verification.
 
 ## License
 
