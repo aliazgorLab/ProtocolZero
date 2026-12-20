@@ -92,10 +92,12 @@ Protocol Zero is designed with **location as a first-class citizen**. It uses st
 
 ## Project Documentation
 
-- [System architecture](./system_architecture.md) explains how reports reach nearby volunteers and response teams.
-- [API reference](./API_DOCUMENTATION.md) shows how to authenticate with Firebase and call protected endpoints.
-- [Implementation roadmap](./PROTOCOL_ZERO_ROADMAP.md) outlines the six phases of the prototype.
-- [Design plan](./design_plan.md) breaks down the remaining work, including resource allocation and email verification.
+We recommend the following reading order for new contributors.
+
+1. [System architecture](./system_architecture.md) explains how reports reach nearby volunteers and response teams.
+2. [API reference](./API_DOCUMENTATION.md) shows how to authenticate with Firebase and call protected endpoints.
+3. [Implementation roadmap](./PROTOCOL_ZERO_ROADMAP.md) outlines the six phases of the prototype.
+4. [Design plan](./design_plan.md) breaks down the remaining work, including resource allocation and email verification.
 
 ## License
 
